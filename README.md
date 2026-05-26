@@ -1,2 +1,2 @@
 # my-spring-ai
-spring AI 使用事例
+spring AI 使用示例
