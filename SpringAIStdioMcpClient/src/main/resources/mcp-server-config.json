@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "spring-ai-mcp-weather": {
+      "command": "D:\\Program Files\\Java\\jdk17\\jdk\\bin\\java.exe",
+      "args": [
+        "-Dspring.ai.mcp.server.transport=STDIO",
+        "-jar",
+        "D:\\idea_space\\StudySpringAI\\SpringAIMCPStdioServer\\target\\SpringAIMCPStdioServer-0.0.1-SNAPSHOT.jar"
+      ]
+    }
+  }
+}
